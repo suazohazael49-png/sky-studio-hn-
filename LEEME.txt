@@ -1,0 +1,40 @@
+SKY STUDIO — ATELIER
+Portafolio estático de diseño y desarrollo web
+
+ABRIR Y EDITAR
+Extrae el ZIP completo y abre index.html en tu navegador. Para editar en VS Code,
+abre la carpeta portafolio-sky-fondos. Si tu navegador bloquea archivos locales,
+usa Live Server de VS Code. Al publicar, sube index.html junto con assets/.
+Puedes usar un hosting estático. Google Fonts es opcional y el sitio tiene
+fuentes de respaldo. Los fondos se generan en el navegador con Canvas.
+Con movimiento reducido se muestra una versión estática de cada fondo.
+
+CONTACTO Y REDES
+En assets/js/config.js están los campos para correo, WhatsApp, Facebook e
+Instagram oficiales. WhatsApp se escribe con el código de país y sin espacios.
+Facebook e Instagram aceptan la URL HTTPS completa del perfil.
+El formulario de contacto abre WhatsApp al +504 9347-2748 con la consulta
+preparada. El visitante revisa el mensaje y confirma su envío en WhatsApp.
+El correo es opcional. Si se configura solo correo, el formulario abre la
+aplicación de correo del visitante. La demo de productos se ejecuta localmente.
+
+VISTA PREVIA EN FACEBOOK
+La portada para compartir está en assets/sky-social.jpg (1200 × 630).
+Cuando tengas el dominio público, cambia el valor og:image en index.html por
+la URL HTTPS absoluta de esa imagen y agrega el og:url de la portada.
+
+PORTAFOLIO
+Entre Inicio y Proyectos está el panel animado SCROLL. Ábrelo con la
+primera flecha desde Inicio o con el enlace Tecnologías del menú.
+El arco reúne 14 proyectos con capturas. Instituto Santa Clara conserva las capturas de
+escritorio y móvil tomadas en su sitio publicado.
+Del V2 se capturaron sus nueve vistas originales de proyecto en modo local.
+Los ZIP adicionales aportaron vistas de ARA Residences, Byte Tech, Airbnb
+Riviera, Metrix Live y Fan Coffee.
+Las tarjetas con un recorrido de página lo reproducen al quedar centradas.
+Para incorporar material, guarda los archivos en assets/projects y declara
+sus rutas en la lista projects de assets/js/atelier.js.
+
+El arco usa flechas, rueda, gestos y un botón para pausar o reanudar el
+recorrido. Toca una tarjeta lateral para centrarla y toca el centro para abrir
+su ficha. Con movimiento reducido se inicia en pausa.

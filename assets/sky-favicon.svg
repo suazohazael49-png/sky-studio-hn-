@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 880">
+  <title>SKY</title>
+  <g transform="translate(-128 -136) scale(1 1.92)" fill="#fff" stroke="#101725" stroke-width="19" stroke-linejoin="round" paint-order="stroke fill">
+    <path d="M214 205H455L421 257H256L236 281H410L436 309L400 395H159L195 344H359L377 318H203L176 292Z"/>
+    <path d="M469 205H540L508 286L612 205H698L577 302L640 395H560L514 335L493 395H422Z"/>
+    <path fill="#19c3e3" d="M693 205H778L813 273L893 205H979L843 328L820 395H749L777 320Z"/>
+  </g>
+</svg>
